@@ -10,3 +10,6 @@ firestore.rules
 
 # 데모 이미지 작업물(개인 캡처 포함 가능) — 배포 금지
 img/demo/_*
+
+_backup
+폴더-안내.md

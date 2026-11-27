@@ -8,3 +8,7 @@ worker/.secrets/
 img/demo/_raw/
 img/demo/_private/
 img/demo/_work/
+
+# 수정 전 백업(로컬 보관용)
+_backup/
+*.pre-*
