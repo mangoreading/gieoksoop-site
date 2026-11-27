@@ -188,6 +188,10 @@
       window.location.href = 'contact.html';
       return;
     }
+    if (nextPage === 'download.html' && user) {
+      window.location.href = 'download.html';
+      return;
+    }
     window.location.href = 'account.html' + window.location.search;
   }
 </script>

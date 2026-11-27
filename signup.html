@@ -165,7 +165,9 @@
 
     try {
       await signUp(name, email, password);
-      window.location.href = 'account.html' + window.location.search;
+      // 다운로드 페이지에서 가입하러 온 경우(next=download.html) 가입 직후 바로 다운로드 페이지로 돌려보낸다(허용 목록의 페이지만).
+      const nextPage = new URLSearchParams(window.location.search).get('next');
+      window.location.href = nextPage === 'download.html' ? 'download.html' : 'account.html' + window.location.search;
     } catch (err) {
       errorBox.textContent = friendlyAuthError(err);
       errorBox.style.display = 'block';
